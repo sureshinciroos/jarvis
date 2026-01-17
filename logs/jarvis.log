@@ -1,0 +1,21 @@
+2025-11-20 13:46:19,822 - jarvis.agent.api_contract - INFO - api_contract agent initialized
+2025-11-20 13:46:19,823 - jarvis.orchestrator - ERROR - Failed to initialize API Contract Agent: 'ApiContractAgent' object has no attribute 'repo_path'
+2025-11-20 13:46:19,823 - jarvis.agent.github - INFO - github agent initialized
+2025-11-20 13:46:19,823 - jarvis.orchestrator - ERROR - Failed to initialize GitHub Agent: 'GitHubAgent' object has no attribute 'token'
+2025-11-20 13:46:19,823 - jarvis.orchestrator - INFO - Initialized 0 agents
+2025-11-20 13:46:19,823 - jarvis.server - INFO - Jarvis MCP Server initialized
+2025-11-20 13:46:20,955 - jarvis.agent.api_contract - INFO - api_contract agent initialized
+2025-11-20 13:46:20,955 - jarvis.orchestrator - ERROR - Failed to initialize API Contract Agent: 'ApiContractAgent' object has no attribute 'repo_path'
+2025-11-20 13:46:20,955 - jarvis.agent.github - INFO - github agent initialized
+2025-11-20 13:46:20,955 - jarvis.orchestrator - ERROR - Failed to initialize GitHub Agent: 'GitHubAgent' object has no attribute 'token'
+2025-11-20 13:46:20,955 - jarvis.orchestrator - INFO - Initialized 0 agents
+2025-11-20 13:46:20,955 - jarvis.server - INFO - Jarvis MCP Server initialized
+2025-11-20 13:47:40,120 - jarvis.agent.api_contract - INFO - api_contract agent initialized
+2025-11-20 13:47:40,120 - jarvis.agent.api_contract - ERROR - API docs repository path not found: ${API_DOCS_REPO}
+2025-11-20 13:47:40,120 - jarvis.agent.api_contract - WARNING - api_contract agent configuration validation failed
+2025-11-20 13:47:40,120 - jarvis.orchestrator - INFO - API Contract Agent initialized
+2025-11-20 13:47:40,121 - jarvis.agent.github - INFO - github agent initialized
+2025-11-20 13:47:40,536 - jarvis.agent.github - ERROR - Failed to initialize GitHub client: 401 {"message": "Bad credentials", "documentation_url": "https://docs.github.com/rest", "status": "401"}
+2025-11-20 13:47:40,537 - jarvis.orchestrator - INFO - GitHub Agent initialized
+2025-11-20 13:47:40,537 - jarvis.orchestrator - INFO - Initialized 2 agents
+2025-11-20 13:47:40,537 - jarvis.server - INFO - Jarvis MCP Server initialized

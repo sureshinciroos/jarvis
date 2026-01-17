@@ -1,0 +1,32 @@
+[project]
+name = "jarvis-mcp-server"
+version = "1.0.0"
+description = "Multi-agent orchestration system for Claude Code"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+    { name = "Suresh" }
+]
+
+dependencies = [
+    "mcp>=1.0.0",
+    "PyGithub>=2.1.1",
+    "PyYAML>=6.0.1",
+    "python-dotenv>=1.0.0",
+    "GitPython>=3.1.40",
+    "typing-extensions>=4.9.0",
+]
+
+[project.scripts]
+jarvis = "server:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.uv]
+dev-dependencies = []
+
+[tool.hatch.build.targets.wheel]
+packages = ["."]
